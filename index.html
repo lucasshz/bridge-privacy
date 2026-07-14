@@ -1,0 +1,216 @@
+<title>Política de Privacidade — Bridge</title>
+<style>
+  :root {
+    --ground: #faf8f7;
+    --surface: #ffffff;
+    --ink: #211c1b;
+    --ink-soft: #5c5350;
+    --ink-faint: #8a807c;
+    --hair: #ece6e4;
+    --accent: #d62828;
+    --accent-soft: #fbeaea;
+    --focus: #d62828;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #17130f;
+      --surface: #201a16;
+      --ink: #f2ece9;
+      --ink-soft: #b7aca6;
+      --ink-faint: #8a7d76;
+      --hair: #322a25;
+      --accent: #ff6b5e;
+      --accent-soft: #2a1a17;
+      --focus: #ff6b5e;
+    }
+  }
+  :root[data-theme="light"] {
+    --ground: #faf8f7; --surface: #ffffff; --ink: #211c1b; --ink-soft: #5c5350;
+    --ink-faint: #8a807c; --hair: #ece6e4; --accent: #d62828; --accent-soft: #fbeaea; --focus: #d62828;
+  }
+  :root[data-theme="dark"] {
+    --ground: #17130f; --surface: #201a16; --ink: #f2ece9; --ink-soft: #b7aca6;
+    --ink-faint: #8a7d76; --hair: #322a25; --accent: #ff6b5e; --accent-soft: #2a1a17; --focus: #ff6b5e;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: clamp(2rem, 5vw, 4.5rem) 1.5rem 5rem; }
+
+  header { display: flex; flex-direction: column; gap: 1.25rem; padding-bottom: 2rem; border-bottom: 1px solid var(--hair); }
+  .brand { display: flex; align-items: center; gap: 0.85rem; }
+  .brand svg { width: 44px; height: 44px; border-radius: 11px; flex: none; }
+  .brand .name { font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; }
+  .brand .kind { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.13em; color: var(--ink-faint); margin-top: 2px; }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.7rem);
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+    margin: 0.4rem 0 0;
+  }
+  .updated { font-size: 0.85rem; color: var(--ink-faint); }
+  .updated strong { color: var(--ink-soft); font-weight: 600; }
+
+  .lede { font-size: 1.12rem; color: var(--ink-soft); margin: 2.25rem 0 0; text-wrap: pretty; }
+
+  section { margin-top: 2.75rem; }
+  h2 {
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.11em;
+    color: var(--accent);
+    margin: 0 0 0.85rem;
+    display: flex; align-items: baseline; gap: 0.6rem;
+  }
+  h2 .n { font-variant-numeric: tabular-nums; color: var(--ink-faint); font-weight: 600; }
+  h2 .t { color: var(--ink); font-size: 1.18rem; text-transform: none; letter-spacing: -0.01em; font-weight: 650; }
+  section p { margin: 0.7rem 0; color: var(--ink-soft); }
+  section p strong, li strong { color: var(--ink); font-weight: 650; }
+
+  ul { margin: 0.7rem 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+  li { position: relative; padding-left: 1.4rem; color: var(--ink-soft); }
+  li::before {
+    content: ""; position: absolute; left: 0.15rem; top: 0.68em;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+  }
+
+  .callout {
+    margin-top: 1rem; padding: 1.1rem 1.3rem; background: var(--accent-soft);
+    border: 1px solid var(--hair); border-radius: 14px; color: var(--ink);
+  }
+  .callout p { color: var(--ink); margin: 0; }
+
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); }
+  a:hover { border-bottom-color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 3px; }
+
+  .contact { margin-top: 2.75rem; padding: 1.5rem 1.6rem; background: var(--surface); border: 1px solid var(--hair); border-radius: 16px; }
+  .contact h2 { margin-bottom: 1rem; }
+  .contact dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 0.4rem 1.4rem; font-size: 0.97rem; }
+  .contact dt { color: var(--ink-faint); }
+  .contact dd { margin: 0; color: var(--ink); }
+
+  footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--hair); font-size: 0.82rem; color: var(--ink-faint); }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 108 108" role="img" aria-label="Ícone do aplicativo Bridge">
+        <path fill="#d62828" d="M26 4 H82 A22 22 0 0 1 104 26 V82 A22 22 0 0 1 82 104 H26 A22 22 0 0 1 4 82 V26 A22 22 0 0 1 26 4 Z"/>
+        <circle cx="30" cy="54" r="6" fill="#fff"/>
+        <path fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" d="M46 40 A20 20 0 0 1 46 68"/>
+        <path fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" d="M56 32 A30 30 0 0 1 56 76"/>
+        <path fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" d="M66 24 A40 40 0 0 1 66 84"/>
+      </svg>
+      <div>
+        <div class="name">Bridge</div>
+        <div class="kind">Terminal de Pagamentos</div>
+      </div>
+    </div>
+    <div>
+      <h1>Política de Privacidade</h1>
+    </div>
+    <div class="updated">Última atualização: <strong>14 de julho de 2026</strong></div>
+  </header>
+
+  <p class="lede">
+    O aplicativo <strong>Bridge</strong> conecta o terminal de pagamento ao sistema de gestão do
+    estabelecimento para receber e processar cobranças. Esta política explica quais dados o
+    aplicativo trata, para quê e como são protegidos.
+  </p>
+
+  <section>
+    <h2><span class="n">01</span><span class="t">Dados que o aplicativo trata</span></h2>
+    <p>Bridge é um aplicativo operacional instalado no terminal. Ele trata apenas os dados
+      necessários para funcionar:</p>
+    <ul>
+      <li><strong>Identificação do terminal:</strong> modelo do aparelho, versão do aplicativo e
+        um identificador do dispositivo (número de série ou identificador do Android), usados para
+        reconhecer o terminal no sistema.</li>
+      <li><strong>Dados operacionais da transação:</strong> situação (aprovada, negada ou cancelada),
+        NSU, código de autorização, bandeira e os últimos dígitos do cartão — para registrar o
+        resultado da cobrança.</li>
+      <li><strong>Configuração local:</strong> o endereço do servidor e as credenciais de acesso
+        informados na configuração ficam armazenados apenas no próprio aparelho.</li>
+    </ul>
+    <div class="callout">
+      <p><strong>O aplicativo não coleta nem armazena o número completo do cartão, a senha ou o
+        código de segurança (CVV).</strong> Esses dados são tratados pelo aplicativo de pagamento
+        da adquirente, não pelo Bridge.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">02</span><span class="t">Para que os dados são usados</span></h2>
+    <ul>
+      <li>Conectar o terminal ao sistema de gestão e mantê-lo disponível para receber cobranças.</li>
+      <li>Executar as cobranças recebidas e devolver o resultado ao sistema.</li>
+      <li>Identificar o terminal e indicar se ele está on-line.</li>
+    </ul>
+    <p>O aplicativo não cria perfis, não faz publicidade e não utiliza os dados para qualquer
+      finalidade além da operação do terminal.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">03</span><span class="t">Compartilhamento</span></h2>
+    <p>Os dados operacionais são compartilhados apenas com quem participa do processamento da
+      cobrança:</p>
+    <ul>
+      <li>O <strong>servidor de gestão</strong> ao qual o terminal está conectado, para registrar
+        a venda.</li>
+      <li>A <strong>adquirente (Getnet)</strong> e as bandeiras envolvidas, para processar o
+        pagamento.</li>
+    </ul>
+    <p>Não vendemos, alugamos nem cedemos dados a terceiros para fins de marketing.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">04</span><span class="t">Armazenamento e segurança</span></h2>
+    <p>A comunicação entre o aplicativo e o servidor é feita por conexão criptografada. Os dados de
+      configuração ficam restritos ao próprio terminal, e os dados de transação são transmitidos ao
+      sistema de gestão e não são retidos permanentemente no aparelho.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">05</span><span class="t">Direitos do titular</span></h2>
+    <p>Nos termos da Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018), o titular pode
+      solicitar informações sobre o tratamento de seus dados, bem como correção ou eliminação,
+      pelos canais de contato abaixo.</p>
+  </section>
+
+  <section>
+    <h2><span class="n">06</span><span class="t">Alterações desta política</span></h2>
+    <p>Esta política pode ser atualizada para refletir mudanças no aplicativo ou na legislação. A
+      data da última atualização é sempre indicada no topo desta página.</p>
+  </section>
+
+  <div class="contact">
+    <h2><span class="t">Contato</span></h2>
+    <dl>
+      <dt>Aplicativo</dt><dd>Bridge — Terminal de Pagamentos</dd>
+      <dt>Responsável</dt><dd>Lojas Oxigênio</dd>
+      <dt>E-mail</dt><dd><a href="mailto:lucas@lojasoxigenio.com">lucas@lojasoxigenio.com</a></dd>
+    </dl>
+  </div>
+
+  <footer>
+    Bridge · Terminal de Pagamentos — Política de Privacidade.
+  </footer>
+</div>
